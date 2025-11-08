@@ -1,0 +1,286 @@
+/* Basic Reset & Body Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif; /* Poppins is a good choice for modern look, similar to image */
+    background-color: #212121; /* Dark background */
+    color: #f0f0f0; /* Light text */
+    line-height: 1.6;
+    overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+.container {
+    max-width: 1200px; /* Max width for content */
+    margin: 0 auto;
+    padding: 0 20px; /* Padding on sides */
+}
+
+/* Typography */
+h1 {
+    font-size: 3.5rem; /* Large heading */
+    margin-bottom: 20px;
+    line-height: 1.2;
+    color: #fff;
+}
+
+h1 .highlight {
+    color: #ff014f; /* Accent color for highlighted text */
+}
+
+h4 {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+p {
+    font-size: 1.1rem;
+    color: #ccc;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Navbar Styling */
+.navbar {
+    background-color: #212121;
+    padding: 20px 0;
+    position: fixed; /* Fixed at the top */
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.navbar .logo img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* Circular avatar */
+    margin-right: 10px;
+    border: 2px solid #ff014f; /* Accent border */
+}
+
+.navbar .nav-links ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar .nav-links li {
+    margin-left: 30px;
+}
+
+.navbar .nav-links a {
+    color: #ddd;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-links a:hover {
+    color: #ff014f; /* Accent color on hover */
+}
+
+.navbar .buy-now-btn {
+    background-color: #ff014f; /* Accent background */
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.navbar .buy-now-btn:hover {
+    background-color: #e60045; /* Darker accent on hover */
+}
+
+/* Hero Section Styling */
+.hero-section {
+    min-height: 100vh; /* Full viewport height */
+    display: flex;
+    align-items: center;
+    padding-top: 100px; /* Space for fixed navbar */
+    background-color: #212121;
+}
+
+.hero-section .container {
+    display: flex;
+    align-items: center;
+    gap: 40px; /* Space between content and image */
+}
+
+.hero-content {
+    flex: 1; /* Takes up available space */
+    padding-right: 20px; /* Little space before image */
+}
+
+.hero-image {
+    flex: 1; /* Takes up available space */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px; /* Slightly rounded corners */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); /* Subtle shadow */
+}
+
+.welcome-text {
+    color: #888;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.description-text {
+    margin-bottom: 40px;
+    max-width: 500px;
+}
+
+/* Social & Skills Section */
+.social-skills {
+    display: flex;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.social-skills .find-me,
+.social-skills .best-skill {
+    flex: 1;
+}
+
+.social-skills .icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.social-skills .icons a {
+    color: #ff014f; /* Accent color for icons */
+    font-size: 1.5rem;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #2a2a2a; /* Darker background for icons */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.social-skills .icons a:hover {
+    background-color: #ff014f;
+    color: #fff;
+}
+
+/* Scroll to Top Button */
+.scroll-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #ff014f;
+    color: #fff;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    z-index: 999;
+    transition: background-color 0.3s ease;
+}
+
+.scroll-to-top:hover {
+    background-color: #e60045;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .navbar .nav-links {
+        display: none; /* Hide nav links on smaller screens */
+    }
+
+    .hero-section .container {
+        flex-direction: column; /* Stack content and image vertically */
+        text-align: center;
+    }
+
+    .hero-content {
+        padding-right: 0;
+        margin-bottom: 40px;
+    }
+
+    .hero-image img {
+        max-width: 80%; /* Adjust image size */
+    }
+
+    .social-skills {
+        flex-direction: column; /* Stack social/skills vertically */
+        align-items: center;
+        gap: 20px;
+    }
+
+    .social-skills .find-me,
+    .social-skills .best-skill {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    h1 {
+        font-size: 2.8rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar .logo {
+        font-size: 1.2rem;
+    }
+    .navbar .logo img {
+        width: 30px;
+        height: 30px;
+    }
+    .navbar .buy-now-btn {
+        padding: 8px 15px;
+        font-size: 0.8rem;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    .description-text {
+        font-size: 1rem;
+    }
+    .scroll-to-top {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+        bottom: 20px;
+        right: 20px;
+    }
+}
